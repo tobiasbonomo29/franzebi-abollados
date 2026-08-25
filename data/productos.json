@@ -1,0 +1,623 @@
+{
+  "_origen": "Generado desde ABOLLADOS.csv (export de la planilla).",
+  "mes": "AGOSTO",
+  "moneda": {
+    "minorista": "ARS",
+    "mayorista": "USD"
+  },
+  "fallas": {
+    "Falla 1": 15,
+    "Falla 2": 25,
+    "Falla 3": 30
+  },
+  "productos": [
+    {
+      "id": 976,
+      "nombre": "AL WATANIAH DURRAT AL AROOS 85ML",
+      "falla": "Falla 1",
+      "minorista": 34000,
+      "mayorista": 18,
+      "estado": "Disponible"
+    },
+    {
+      "id": 1242,
+      "nombre": "ARMAF MISS ARMAF ATTITUDE 100ML",
+      "falla": "Falla 2",
+      "minorista": 52000,
+      "mayorista": 28,
+      "estado": "Disponible"
+    },
+    {
+      "id": 470,
+      "nombre": "LATTAFA ECLAIRE 100ML",
+      "falla": "Falla 3",
+      "minorista": 57000,
+      "mayorista": 31,
+      "estado": "Disponible"
+    },
+    {
+      "id": 1086,
+      "nombre": "AL WATANIAH OUD MYSTERY INTENSE 100ML",
+      "falla": "Falla 1",
+      "minorista": 34000,
+      "mayorista": 18,
+      "estado": "Disponible"
+    },
+    {
+      "id": 1186,
+      "nombre": "ARMAF ODYSSEY EAU DE MONTAGNE 100ML",
+      "falla": "Falla 2",
+      "minorista": 37000,
+      "mayorista": 21,
+      "estado": "Disponible"
+    },
+    {
+      "id": 448,
+      "nombre": "ARMAF CLUB DE NUIT MALEKA 105ML",
+      "falla": "Falla 1",
+      "minorista": 67000,
+      "mayorista": 36,
+      "estado": "Disponible"
+    },
+    {
+      "id": 364,
+      "nombre": "BHARARA KING EDP 100ML",
+      "falla": "Falla 2",
+      "minorista": 90000,
+      "mayorista": 48,
+      "estado": "Disponible"
+    },
+    {
+      "id": 448,
+      "nombre": "ARMAF CLUB DE NUIT MALEKA 105ML",
+      "falla": "Falla 1",
+      "minorista": 67000,
+      "mayorista": 36,
+      "estado": "Disponible"
+    },
+    {
+      "id": 372,
+      "nombre": "EMPER STALLION 53 100ML",
+      "falla": "Falla 2",
+      "minorista": 36000,
+      "mayorista": 20,
+      "estado": "Disponible"
+    },
+    {
+      "id": 448,
+      "nombre": "ARMAF CLUB DE NUIT MALEKA 105ML",
+      "falla": "Falla 1",
+      "minorista": 67000,
+      "mayorista": 36,
+      "estado": "Disponible"
+    },
+    {
+      "id": 978,
+      "nombre": "FRENCH AVENUE COCOA MORADO 100ML",
+      "falla": "Falla 2",
+      "minorista": 45000,
+      "mayorista": 24,
+      "estado": "Disponible"
+    },
+    {
+      "id": 448,
+      "nombre": "ARMAF CLUB DE NUIT MALEKA 105ML",
+      "falla": "Falla 1",
+      "minorista": 67000,
+      "mayorista": 36,
+      "estado": "Disponible"
+    },
+    {
+      "id": 3512,
+      "nombre": "L'AFFAIR SUMMER SHOCKWAVE 100ML",
+      "falla": "Falla 2",
+      "minorista": 51000,
+      "mayorista": 27,
+      "estado": "Disponible"
+    },
+    {
+      "id": 448,
+      "nombre": "ARMAF CLUB DE NUIT MALEKA 105ML",
+      "falla": "Falla 1",
+      "minorista": 67000,
+      "mayorista": 36,
+      "estado": "Disponible"
+    },
+    {
+      "id": 468,
+      "nombre": "LATTAFA ANSAAM GOLD 100ML",
+      "falla": "Falla 2",
+      "minorista": 39000,
+      "mayorista": 21,
+      "estado": "Disponible"
+    },
+    {
+      "id": 452,
+      "nombre": "ARMAF ISLAND BLISS 100ML",
+      "falla": "Falla 1",
+      "minorista": 58000,
+      "mayorista": 32,
+      "estado": "Disponible"
+    },
+    {
+      "id": 384,
+      "nombre": "LATTAFA ASAD 100ML",
+      "falla": "Falla 2",
+      "minorista": 45000,
+      "mayorista": 24,
+      "estado": "Disponible"
+    },
+    {
+      "id": 1242,
+      "nombre": "ARMAF MISS ARMAF ATTITUDE 100ML",
+      "falla": "Falla 1",
+      "minorista": 59000,
+      "mayorista": 32,
+      "estado": "Disponible"
+    },
+    {
+      "id": 384,
+      "nombre": "LATTAFA ASAD 100ML",
+      "falla": "Falla 2",
+      "minorista": 45000,
+      "mayorista": 24,
+      "estado": "Disponible"
+    },
+    {
+      "id": 1243,
+      "nombre": "ARMAF MISS ARMAF CATWALK 100ML",
+      "falla": "Falla 1",
+      "minorista": 59000,
+      "mayorista": 32,
+      "estado": "Disponible"
+    },
+    {
+      "id": 384,
+      "nombre": "LATTAFA ASAD 100ML",
+      "falla": "Falla 2",
+      "minorista": 45000,
+      "mayorista": 24,
+      "estado": "Disponible"
+    },
+    {
+      "id": 1243,
+      "nombre": "ARMAF MISS ARMAF CATWALK 100ML",
+      "falla": "Falla 1",
+      "minorista": 59000,
+      "mayorista": 32,
+      "estado": "Disponible"
+    },
+    {
+      "id": 384,
+      "nombre": "LATTAFA ASAD 100ML",
+      "falla": "Falla 2",
+      "minorista": 45000,
+      "mayorista": 24,
+      "estado": "Disponible"
+    },
+    {
+      "id": 730,
+      "nombre": "ARMAF ODYSSEY AQUA 100ML",
+      "falla": "Falla 1",
+      "minorista": 56000,
+      "mayorista": 31,
+      "estado": "Disponible"
+    },
+    {
+      "id": 390,
+      "nombre": "LATTAFA BADE'E AL OUD HONOR & GLORY 100ML",
+      "falla": "Falla 2",
+      "minorista": 37000,
+      "mayorista": 21,
+      "estado": "Disponible"
+    },
+    {
+      "id": 453,
+      "nombre": "ARMAF ODYSSEY CANDEE 100ML",
+      "falla": "Falla 1",
+      "minorista": 42000,
+      "mayorista": 23,
+      "estado": "Disponible"
+    },
+    {
+      "id": 393,
+      "nombre": "LATTAFA EMEER 100ML",
+      "falla": "Falla 2",
+      "minorista": 57000,
+      "mayorista": 31,
+      "estado": "Disponible"
+    },
+    {
+      "id": 453,
+      "nombre": "ARMAF ODYSSEY CANDEE 100ML",
+      "falla": "Falla 1",
+      "minorista": 42000,
+      "mayorista": 23,
+      "estado": "Disponible"
+    },
+    {
+      "id": 980,
+      "nombre": "LATTAFA HAYAATI GOLD ELIXIR 100ML",
+      "falla": "Falla 2",
+      "minorista": 26000,
+      "mayorista": 14,
+      "estado": "Disponible"
+    },
+    {
+      "id": 358,
+      "nombre": "ARMAF ODYSSEY HOMME WHITE 100ML",
+      "falla": "Falla 1",
+      "minorista": 54000,
+      "mayorista": 29,
+      "estado": "Disponible"
+    },
+    {
+      "id": 531,
+      "nombre": "LATTAFA KHAMRAH 100ML",
+      "falla": "Falla 2",
+      "minorista": 42000,
+      "mayorista": 23,
+      "estado": "Disponible"
+    },
+    {
+      "id": 358,
+      "nombre": "ARMAF ODYSSEY HOMME WHITE 100ML",
+      "falla": "Falla 1",
+      "minorista": 54000,
+      "mayorista": 29,
+      "estado": "Disponible"
+    },
+    {
+      "id": 530,
+      "nombre": "LATTAFA KHAMRAH QAHWA 100ML",
+      "falla": "Falla 2",
+      "minorista": 39000,
+      "mayorista": 21,
+      "estado": "Disponible"
+    },
+    {
+      "id": 358,
+      "nombre": "ARMAF ODYSSEY HOMME WHITE 100ML",
+      "falla": "Falla 1",
+      "minorista": 54000,
+      "mayorista": 29,
+      "estado": "Disponible"
+    },
+    {
+      "id": 402,
+      "nombre": "LATTAFA MAAHIR LEGACY 100ML",
+      "falla": "Falla 2",
+      "minorista": 40000,
+      "mayorista": 22,
+      "estado": "Disponible"
+    },
+    {
+      "id": 467,
+      "nombre": "LATTAFA ANGHAM 100ML",
+      "falla": "Falla 1",
+      "minorista": 48000,
+      "mayorista": 26,
+      "estado": "Disponible"
+    },
+    {
+      "id": 477,
+      "nombre": "LATTAFA MAYAR 100ML",
+      "falla": "Falla 2",
+      "minorista": 39000,
+      "mayorista": 21,
+      "estado": "Disponible"
+    },
+    {
+      "id": 384,
+      "nombre": "LATTAFA ASAD 100ML",
+      "falla": "Falla 1",
+      "minorista": 51000,
+      "mayorista": 28,
+      "estado": "Disponible"
+    },
+    {
+      "id": 477,
+      "nombre": "LATTAFA MAYAR 100ML",
+      "falla": "Falla 2",
+      "minorista": 39000,
+      "mayorista": 21,
+      "estado": "Disponible"
+    },
+    {
+      "id": 3947,
+      "nombre": "LATTAFA ASDAAF RANEEN 80ML",
+      "falla": "Falla 1",
+      "minorista": 48000,
+      "mayorista": 26,
+      "estado": "Disponible"
+    },
+    {
+      "id": 477,
+      "nombre": "LATTAFA MAYAR 100ML",
+      "falla": "Falla 2",
+      "minorista": 39000,
+      "mayorista": 21,
+      "estado": "Disponible"
+    },
+    {
+      "id": 390,
+      "nombre": "LATTAFA BADE'E AL OUD HONOR & GLORY 100ML",
+      "falla": "Falla 1",
+      "minorista": 42000,
+      "mayorista": 23,
+      "estado": "Disponible"
+    },
+    {
+      "id": 3516,
+      "nombre": "LATTAFA OPULENT OUD 100ML",
+      "falla": "Falla 2",
+      "minorista": 26000,
+      "mayorista": 14,
+      "estado": "Disponible"
+    },
+    {
+      "id": 390,
+      "nombre": "LATTAFA BADE'E AL OUD HONOR & GLORY 100ML",
+      "falla": "Falla 1",
+      "minorista": 42000,
+      "mayorista": 23,
+      "estado": "Disponible"
+    },
+    {
+      "id": 407,
+      "nombre": "LATTAFA QAED AL FURSAN UNLIMITED 90ML",
+      "falla": "Falla 2",
+      "minorista": 25000,
+      "mayorista": 14,
+      "estado": "Disponible"
+    },
+    {
+      "id": 470,
+      "nombre": "LATTAFA ECLAIRE 100ML",
+      "falla": "Falla 1",
+      "minorista": 69000,
+      "mayorista": 38,
+      "estado": "Disponible"
+    },
+    {
+      "id": 529,
+      "nombre": "LATTAFA YARA MOI 100ML",
+      "falla": "Falla 2",
+      "minorista": 34000,
+      "mayorista": 18,
+      "estado": "Disponible"
+    },
+    {
+      "id": 470,
+      "nombre": "LATTAFA ECLAIRE 100ML",
+      "falla": "Falla 1",
+      "minorista": 69000,
+      "mayorista": 38,
+      "estado": "Disponible"
+    },
+    {
+      "id": 529,
+      "nombre": "LATTAFA YARA MOI 100ML",
+      "falla": "Falla 2",
+      "minorista": 34000,
+      "mayorista": 18,
+      "estado": "Disponible"
+    },
+    {
+      "id": 470,
+      "nombre": "LATTAFA ECLAIRE 100ML",
+      "falla": "Falla 1",
+      "minorista": 69000,
+      "mayorista": 38,
+      "estado": "Disponible"
+    },
+    {
+      "id": 529,
+      "nombre": "LATTAFA YARA MOI 100ML",
+      "falla": "Falla 2",
+      "minorista": 34000,
+      "mayorista": 18,
+      "estado": "Disponible"
+    },
+    {
+      "id": 980,
+      "nombre": "LATTAFA HAYAATI GOLD ELIXIR 100ML",
+      "falla": "Falla 1",
+      "minorista": 29000,
+      "mayorista": 16,
+      "estado": "Disponible"
+    },
+    {
+      "id": 529,
+      "nombre": "LATTAFA YARA MOI 100ML",
+      "falla": "Falla 2",
+      "minorista": 34000,
+      "mayorista": 18,
+      "estado": "Disponible"
+    },
+    {
+      "id": 530,
+      "nombre": "LATTAFA KHAMRAH QAHWA 100ML",
+      "falla": "Falla 1",
+      "minorista": 45000,
+      "mayorista": 24,
+      "estado": "Disponible"
+    },
+    {
+      "id": 529,
+      "nombre": "LATTAFA YARA MOI 100ML",
+      "falla": "Falla 2",
+      "minorista": 34000,
+      "mayorista": 18,
+      "estado": "Disponible"
+    },
+    {
+      "id": 402,
+      "nombre": "LATTAFA MAAHIR LEGACY 100ML",
+      "falla": "Falla 1",
+      "minorista": 45000,
+      "mayorista": 25,
+      "estado": "Disponible"
+    },
+    {
+      "id": 489,
+      "nombre": "LATTAFA YARA ROSA 100ML",
+      "falla": "Falla 2",
+      "minorista": 45000,
+      "mayorista": 24,
+      "estado": "Disponible"
+    },
+    {
+      "id": 407,
+      "nombre": "LATTAFA QAED AL FURSAN UNLIMITED 90ML",
+      "falla": "Falla 1",
+      "minorista": 28000,
+      "mayorista": 16,
+      "estado": "Disponible"
+    },
+    {
+      "id": 489,
+      "nombre": "LATTAFA YARA ROSA 100ML",
+      "falla": "Falla 2",
+      "minorista": 45000,
+      "mayorista": 24,
+      "estado": "Disponible"
+    },
+    {
+      "id": 407,
+      "nombre": "LATTAFA QAED AL FURSAN UNLIMITED 90ML",
+      "falla": "Falla 1",
+      "minorista": 28000,
+      "mayorista": 16,
+      "estado": "Disponible"
+    },
+    {
+      "id": 3946,
+      "nombre": "MAISON ALHAMBRA GLACIER LE NOIR 100ML",
+      "falla": "Falla 2",
+      "minorista": 30000,
+      "mayorista": 16,
+      "estado": "Disponible"
+    },
+    {
+      "id": 408,
+      "nombre": "LATTAFA QIMMAH FOR MEN 100ML",
+      "falla": "Falla 1",
+      "minorista": 31000,
+      "mayorista": 17,
+      "estado": "Disponible"
+    },
+    {
+      "id": 3946,
+      "nombre": "MAISON ALHAMBRA GLACIER LE NOIR 100ML",
+      "falla": "Falla 2",
+      "minorista": 30000,
+      "mayorista": 16,
+      "estado": "Disponible"
+    },
+    {
+      "id": 489,
+      "nombre": "LATTAFA YARA ROSA 100ML",
+      "falla": "Falla 1",
+      "minorista": 51000,
+      "mayorista": 28,
+      "estado": "Disponible"
+    },
+    {
+      "id": 3946,
+      "nombre": "MAISON ALHAMBRA GLACIER LE NOIR 100ML",
+      "falla": "Falla 2",
+      "minorista": 30000,
+      "mayorista": 16,
+      "estado": "Disponible"
+    },
+    {
+      "id": 489,
+      "nombre": "LATTAFA YARA ROSA 100ML",
+      "falla": "Falla 1",
+      "minorista": 51000,
+      "mayorista": 28,
+      "estado": "Disponible"
+    },
+    {
+      "id": 416,
+      "nombre": "MAISON ALHAMBRA JEAN LOWE IMMORTAL 100ML",
+      "falla": "Falla 2",
+      "minorista": 39000,
+      "mayorista": 21,
+      "estado": "Disponible"
+    },
+    {
+      "id": 496,
+      "nombre": "MAISON ALHAMBRA LIBRE LEONIE 100ML",
+      "falla": "Falla 1",
+      "minorista": 66000,
+      "mayorista": 36,
+      "estado": "Disponible"
+    },
+    {
+      "id": 416,
+      "nombre": "MAISON ALHAMBRA JEAN LOWE IMMORTAL 100ML",
+      "falla": "Falla 2",
+      "minorista": 39000,
+      "mayorista": 21,
+      "estado": "Disponible"
+    },
+    {
+      "id": 424,
+      "nombre": "MAISON ALHAMBRA SALVO EDP 100ML",
+      "falla": "Falla 1",
+      "minorista": 44000,
+      "mayorista": 24,
+      "estado": "Disponible"
+    },
+    {
+      "id": 421,
+      "nombre": "MAISON ALHAMBRA OPULENCE LEATHER 100ML",
+      "falla": "Falla 2",
+      "minorista": 37000,
+      "mayorista": 21,
+      "estado": "Disponible"
+    },
+    {
+      "id": 1093,
+      "nombre": "RASASI HAWAS FOR HIM KOBRA 100ML",
+      "falla": "Falla 1",
+      "minorista": 70000,
+      "mayorista": 39,
+      "estado": "Disponible"
+    },
+    {
+      "id": 421,
+      "nombre": "MAISON ALHAMBRA OPULENCE LEATHER 100ML",
+      "falla": "Falla 2",
+      "minorista": 37000,
+      "mayorista": 21,
+      "estado": "Disponible"
+    },
+    {
+      "id": 502,
+      "nombre": "RAVE NOW WOMEN 100ML",
+      "falla": "Falla 1",
+      "minorista": 45000,
+      "mayorista": 24,
+      "estado": "Disponible"
+    },
+    {
+      "id": 423,
+      "nombre": "MAISON ALHAMBRA PHILOS PURA 100ML",
+      "falla": "Falla 2",
+      "minorista": 33000,
+      "mayorista": 18,
+      "estado": "Disponible"
+    },
+    {
+      "id": 425,
+      "nombre": "MAISON ALHAMBRA SALVO ELIXIR 60ML",
+      "falla": "Falla 2",
+      "minorista": 38000,
+      "mayorista": 21,
+      "estado": "Disponible"
+    }
+  ]
+}
