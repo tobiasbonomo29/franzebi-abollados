@@ -114,11 +114,6 @@ export default async function Page() {
         </svg>
         <span>Consultar por WhatsApp</span>
       </a>
-
-      <footer>
-        Franzebi Imports &middot; Todos los perfumes son originales. La falla es unicamente
-        en el packaging (caja abollada o dañada), el producto viene sellado.
-      </footer>
     </>
   );
 }
